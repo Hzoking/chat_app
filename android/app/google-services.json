@@ -1,13 +1,13 @@
 {
   "project_info": {
-    "project_number": "29343514289",
-    "project_id": "flash-chat-40348",
-    "storage_bucket": "flash-chat-40348.firebasestorage.app"
+    "project_number": "181737857885",
+    "project_id": "flash-chat-11937",
+    "storage_bucket": "flash-chat-11937.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:29343514289:android:798f91e13e1420f3282c90",
+        "mobilesdk_app_id": "1:181737857885:android:6645501f6fa8b6adfb3eb4",
         "android_client_info": {
           "package_name": "com.nawaf.flashchatnew"
         }
@@ -15,7 +15,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyDmzOKgPvHxbT-yHs6WQY1A6mIrGABGxwY"
+          "current_key": "AIzaSyCXdtIPqwW8jOjK4Ii9LaPjqqRZkq5Y-OM"
         }
       ],
       "services": {
